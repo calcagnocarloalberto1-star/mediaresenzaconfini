@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T15:29:22Z",
+  "generated_at": "2026-12-01T22:40:14Z",
   "count": 27,
   "countries": [
     {
       "id": "IT",
       "name": "Italy",
-      "count": 873
+      "count": 874
     },
     {
       "id": "US",
       "name": "United States",
-      "count": 69
+      "count": 70
     },
     {
       "id": "BD",
