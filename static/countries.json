@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T22:40:14Z",
-  "count": 27,
+  "generated_at": "2026-12-12T19:41:03Z",
+  "count": 28,
   "countries": [
     {
       "id": "IT",
       "name": "Italy",
-      "count": 874
+      "count": 885
     },
     {
       "id": "US",
@@ -38,6 +38,11 @@
       "count": 5
     },
     {
+      "id": "BR",
+      "name": "Brazil",
+      "count": 4
+    },
+    {
       "id": "CA",
       "name": "Canada",
       "count": 4
@@ -53,14 +58,14 @@
       "count": 4
     },
     {
-      "id": "SE",
-      "name": "Sweden",
+      "id": "AZ",
+      "name": "Azerbaijan",
       "count": 3
     },
     {
-      "id": "BR",
-      "name": "Brazil",
-      "count": 2
+      "id": "SE",
+      "name": "Sweden",
+      "count": 3
     },
     {
       "id": "GB",
