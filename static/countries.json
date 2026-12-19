@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:34:41Z",
-  "count": 29,
+  "generated_at": "2026-12-19T10:03:58Z",
+  "count": 30,
   "countries": [
     {
       "id": "IT",
@@ -23,6 +23,11 @@
       "count": 11
     },
     {
+      "id": "ES",
+      "name": "Spain",
+      "count": 9
+    },
+    {
       "id": "FR",
       "name": "France",
       "count": 9
@@ -35,11 +40,6 @@
     {
       "id": "BB",
       "name": "Barbados",
-      "count": 5
-    },
-    {
-      "id": "ES",
-      "name": "Spain",
       "count": 5
     },
     {
@@ -68,6 +68,11 @@
       "count": 3
     },
     {
+      "id": "EG",
+      "name": "Egypt",
+      "count": 2
+    },
+    {
       "id": "GB",
       "name": "United Kingdom",
       "count": 2
@@ -75,6 +80,11 @@
     {
       "id": "PT",
       "name": "Portugal",
+      "count": 2
+    },
+    {
+      "id": "ZM",
+      "name": "Zambia",
       "count": 2
     },
     {
@@ -140,11 +150,6 @@
     {
       "id": "YE",
       "name": "Yemen",
-      "count": 1
-    },
-    {
-      "id": "ZM",
-      "name": "Zambia",
       "count": 1
     }
   ]
