@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T11:29:49Z",
-  "count": 30,
+  "generated_at": "2026-12-26T10:59:52Z",
+  "count": 31,
   "countries": [
     {
       "id": "IT",
       "name": "Italy",
-      "count": 905
+      "count": 962
     },
     {
       "id": "US",
       "name": "United States",
-      "count": 73
+      "count": 76
     },
     {
       "id": "BD",
@@ -20,22 +20,22 @@
     {
       "id": "MA",
       "name": "Morocco",
-      "count": 11
+      "count": 13
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "count": 12
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "count": 9
     },
     {
       "id": "ES",
       "name": "Spain",
       "count": 9
-    },
-    {
-      "id": "FR",
-      "name": "France",
-      "count": 9
-    },
-    {
-      "id": "DE",
-      "name": "Germany",
-      "count": 8
     },
     {
       "id": "BB",
@@ -53,6 +53,11 @@
       "count": 4
     },
     {
+      "id": "EG",
+      "name": "Egypt",
+      "count": 4
+    },
+    {
       "id": "IE",
       "name": "Ireland",
       "count": 4
@@ -60,11 +65,6 @@
     {
       "id": "AZ",
       "name": "Azerbaijan",
-      "count": 3
-    },
-    {
-      "id": "EG",
-      "name": "Egypt",
       "count": 3
     },
     {
@@ -90,6 +90,11 @@
     {
       "id": "CH",
       "name": "Switzerland",
+      "count": 1
+    },
+    {
+      "id": "GA",
+      "name": "Gabon",
       "count": 1
     },
     {
